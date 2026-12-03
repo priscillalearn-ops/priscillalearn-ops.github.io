@@ -23,7 +23,7 @@
 <section class="news-home"><div class="wrap"><div class="col-label"><span>Weekly Current Events</span><span>每週時事英文</span></div>
 <a class="news-lead" href="news/no13-bts.html"><span class="cat">NO. 13｜2026.11.23</span><h3>Lucky Donations and Sea Turtles: Kaohsiung's BTS Weekend</h3><p>高雄的 BTS 週末，幸運捐款與「海龜式追星」</p><span class="more">讀全文＋單字＋句型 →</span></a>
 <p><a href="news.html">看全部時事英文 →</a>　每週更新一篇，加 LINE 第一時間收到。</p></div></section>
-<section class="game-band"><div class="wrap gb-grid"><div><div class="gb-kicker">FREE GAME · 免費英文遊戲</div><h2 class="gb-h">Learning Den<br><span>陪你一起讀書啦</span></h2><p>像素風的英文學習城市：每天一題、和同學一起專注讀書、玩小遊戲收集單字卡。國小、國中、高中都有自己的題庫，免費玩。</p><p><a class="btn gold" href="learning-den/">馬上開始玩 →</a><a class="btn ghost" href="games.html">看遊戲介紹</a></p></div><a class="gb-phone" href="games.html"><img src="img/games/01-city.webp" alt="Learning Den 魔法城市畫面" loading="lazy"></a></div></section>
+<section class="game-band"><div class="wrap gb-grid"><div><div class="gb-kicker">FREE GAME · 免費英文遊戲</div><h2 class="gb-h">Learning Den<br><span>陪你一起讀書啦</span></h2><p>像素風的英文學習城市：每天一題、和同學一起專注讀書、玩小遊戲收集單字卡。國小、國中、高中都有自己的題庫，免費玩。</p><p><a class="btn gold" href="learning-den/">馬上開始玩 →</a><a class="btn ghost" href="games.html">看遊戲介紹</a></p></div><a class="gb-phone" href="games.html"><img src="img/games/01-city.webp" alt="Learning Den 魔法城市畫面" loading="lazy"></a></div><div class="npc-town" data-npc="4"></div></section>
 <section><div class="wrap"><h2>熱門講義<small>Best sellers</small></h2><p class="lead">全部是 PDF，付款後立即寄送下載連結。</p>
 <div class="grid3"><div class="card"><img src="img/grammar1.jpg" alt="Grammar Power 英文文法大補帖 Vol. 1 封面"><div class="body">
 <h3>Grammar Power 英文文法大補帖 Vol. 1</h3><p>高中核心文法・上冊｜適合高一先修、段考急救、學測文法打底</p><div class="price">NT$399</div>
@@ -36,5 +36,20 @@
 <div><div class="foot-h">網站</div><a href="shop.html">講義商店</a><a href="articles.html">學測專欄</a><a href="news.html">時事英文</a><a href="games.html">英文遊戲</a><a href="free.html">免費試閱</a><a href="about.html">關於老師</a></div>
 <div><div class="foot-h">聯絡與購買</div><a href="https://line.me/R/ti/p/%40003qibcu">官方 LINE @003qibcu</a><a href="https://portaly.cc/priscillalearn">Portaly 商店</a><span class="foot-note">購買與下載由 Portaly 處理</span></div></div>
 <div class="wrap foot-copy">© 2026 Priscilla English. 講義內容為原創，請勿轉售或公開分享。</div></footer>
+<script>(()=>{const B='',SAY=['Hi!','Hello!',"Let's study!",'Good job!','See you!','I love English!','One word a day!','Ready?','Nice to meet you!','Keep going!'],
+R=matchMedia('(prefers-reduced-motion: reduce)').matches,all=[];
+document.querySelectorAll('[data-npc]').forEach(t=>{const ids=[1,2,3,4,5,6,7,8].sort(()=>Math.random()-.5).slice(0,+t.dataset.npc||4);
+ids.forEach((id,k)=>{const e=document.createElement('div');e.className='npc';
+e.innerHTML='<img class="fa" src="'+B+'img/npc/npc'+id+'a.svg" alt=""><img class="fb" src="'+B+'img/npc/npc'+id+'b.svg" alt=""><span class="bub"></span>';t.appendChild(e);
+const n={e,t,x:(k+.5)/ids.length*Math.max(t.clientWidth-56,60),d:Math.random()<.5?-1:1,v:.35+Math.random()*.45,wait:Math.random()*120|0,tk:0,say:0};
+e.onclick=()=>talk(n,1);all.push(n);place(n)})});
+function place(n){n.e.style.transform='translateX('+n.x+'px)';n.e.classList.toggle('left',n.d<0)}
+function talk(n,force){if(!force&&Math.random()>.35)return;const b=n.e.querySelector('.bub');b.textContent=SAY[Math.random()*SAY.length|0];n.e.classList.add('talk');n.say=150;n.wait=Math.max(n.wait,120)}
+if(R)return;let f=0;(function loop(){f++;all.forEach(n=>{const W=n.t.clientWidth-56;
+if(n.say>0&&--n.say===0)n.e.classList.remove('talk');
+if(n.wait>0){n.wait--;n.e.classList.remove('step');return}
+n.x+=n.d*n.v;if(n.x<0||n.x>W){n.x=Math.max(0,Math.min(W,n.x));n.d*=-1}
+if(Math.random()<.004){n.wait=60+Math.random()*150|0;talk(n)}else if(Math.random()<.002)n.d*=-1;
+if(f%10===0)n.e.classList.toggle('step');place(n)});requestAnimationFrame(loop)})()})()</script>
 <a class="line-float" href="https://line.me/R/ti/p/%40003qibcu" aria-label="加入官方 LINE 好友"><span class="lf-icon">LINE</span><span>加官方 LINE<br><small>@003qibcu</small></span></a>
 </body></html>
