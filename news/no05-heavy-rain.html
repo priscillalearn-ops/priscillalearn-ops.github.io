@@ -18,10 +18,25 @@
 <section class="feature"><div class="feature-label">Try It Out　實戰練習</div><h2>中翻英</h2><ol class="tries"><li>這場豪雨迫使南部多所學校停課兩天。<span class="tag">Pattern 01</span><details class="ans"><summary>看參考答案</summary><i>The heavy rain forced many schools in southern Taiwan to suspend classes for two days.</i></details></li><li>隨著颱風逼近，許多居民開始儲備食物與飲用水。<span class="tag">Pattern 02</span><details class="ans"><summary>看參考答案</summary><i>With the typhoon approaching, many residents began storing food and drinking water.</i></details></li><li>政府所做的準備遠超過居民原本的預期。<span class="tag">Pattern 03</span><details class="ans"><summary>看參考答案</summary><i>What the government prepared went far beyond what the residents had expected.</i></details></li></ol></section>
 <div class="line-box"><div><b>每週一篇時事英文，加 LINE 第一時間收到</b><br>有看不懂的句子，也可以直接在 LINE 問我。</div><a class="btn line-green" href="https://line.me/R/ti/p/%40003qibcu">＋ 加 LINE 好友</a></div>
 <nav class="col-nav"><a href="no04-opera-house.html">← No. 04 雪梨歌劇院啟動四年大整修，世界遺產迎接下一個世代</a><a href="no06-big-tech-news.html">No. 06 澳洲立法要求科技巨頭為新聞付費，全球政府同步關注 →</a></nav></article>
+<div class="npc-town foot-town" data-npc="4"></div>
 <footer class="site"><div class="wrap foot-grid"><div><div class="foot-brand">Priscilla English</div><div class="foot-tag">Read Clearly, Think Broadly.<br>讀懂文章，想得更遠。</div></div>
 <div><div class="foot-h">網站</div><a href="../shop.html">講義商店</a><a href="../articles.html">學測專欄</a><a href="../news.html">時事英文</a><a href="../games.html">英文遊戲</a><a href="../free.html">免費試閱</a><a href="../about.html">關於老師</a></div>
 <div><div class="foot-h">聯絡與購買</div><a href="https://line.me/R/ti/p/%40003qibcu">官方 LINE @003qibcu</a><a href="https://portaly.cc/priscillalearn">Portaly 商店</a><span class="foot-note">購買與下載由 Portaly 處理</span></div></div>
 <div class="wrap foot-copy">© 2026 Priscilla English. 講義內容為原創，請勿轉售或公開分享。</div></footer>
-
+<script>(()=>{const B='../',SAY=['Hi!','Hello!',"Let's study!",'Good job!','See you!','I love English!','One word a day!','Ready?','Nice to meet you!','Keep going!'],
+R=matchMedia('(prefers-reduced-motion: reduce)').matches,all=[];
+document.querySelectorAll('[data-npc]').forEach(t=>{const ids=[1,2,3,4,5,6,7,8].sort(()=>Math.random()-.5).slice(0,Math.min(+t.dataset.npc||4,innerWidth<700?3:8));
+ids.forEach((id,k)=>{const e=document.createElement('div');e.className='npc';
+e.innerHTML='<img class="fa" src="'+B+'img/npc/npc'+id+'a.svg" alt=""><img class="fb" src="'+B+'img/npc/npc'+id+'b.svg" alt=""><span class="bub"></span>';t.appendChild(e);
+const n={e,t,x:(k+.5)/ids.length*Math.max(t.clientWidth-56,60),d:Math.random()<.5?-1:1,v:.35+Math.random()*.45,wait:Math.random()*120|0,tk:0,say:0};
+e.onclick=()=>talk(n,1);all.push(n);place(n)})});
+function place(n){n.e.style.transform='translateX('+n.x+'px)';n.e.classList.toggle('left',n.d<0);n.e.classList.toggle('eL',n.x<50);n.e.classList.toggle('eR',n.x>n.t.clientWidth-110)}
+function talk(n,force){if(!force&&Math.random()>.35)return;const b=n.e.querySelector('.bub');b.textContent=SAY[Math.random()*SAY.length|0];n.e.classList.add('talk');n.say=150;n.wait=Math.max(n.wait,120)}
+if(R)return;let f=0;(function loop(){f++;all.forEach(n=>{const W=n.t.clientWidth-56;
+if(n.say>0&&--n.say===0)n.e.classList.remove('talk');
+if(n.wait>0){n.wait--;n.e.classList.remove('step');return}
+n.x+=n.d*n.v;if(n.x<0||n.x>W){n.x=Math.max(0,Math.min(W,n.x));n.d*=-1}
+if(Math.random()<.004){n.wait=60+Math.random()*150|0;talk(n)}else if(Math.random()<.002)n.d*=-1;
+if(f%10===0)n.e.classList.toggle('step');place(n)});requestAnimationFrame(loop)})()})()</script>
 <a class="line-float" href="https://line.me/R/ti/p/%40003qibcu" aria-label="加入官方 LINE 好友"><span class="lf-icon">LINE</span><span>加官方 LINE<br><small>@003qibcu</small></span></a>
 </body></html>
