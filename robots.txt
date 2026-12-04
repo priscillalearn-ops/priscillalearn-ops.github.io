@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /random.html
+
+Sitemap: https://priscillalearn-ops.github.io/sitemap.xml

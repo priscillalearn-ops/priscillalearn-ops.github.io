@@ -292,3 +292,49 @@ footer.site .foot-grid a:hover{color:var(--gold)}
 .pb-btns .btn{margin:0;color:#fff;white-space:nowrap}
 .pb-shopee{background:#ee4d2d}.pb-711{background:#00845a}
 @media(max-width:700px){.paper-box{flex-direction:column;align-items:stretch}.pb-btns .btn{flex:1;text-align:center}}
+
+/* ---------- 官網加強 2026-12-04 ---------- */
+.sample-box{display:flex;gap:22px;align-items:flex-start;background:#fff;border:2px solid var(--gold);border-radius:10px;padding:22px;margin-top:40px;box-shadow:0 6px 18px rgba(61,74,102,.08)}
+.sample-box img{width:120px;flex-shrink:0;border-radius:4px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.sample-box h3{margin:4px 0 6px;color:var(--navy);font-size:20px}
+.sample-box p{margin:0 0 6px;font-size:15px;color:#4b5563}
+.sample-box ul{margin:4px 0 12px;padding-left:20px;font-size:14px;color:#4b5563}
+.sb-kicker{font-size:12px;letter-spacing:.12em;color:var(--gold);font-weight:700}
+.btn.sb-main{background:var(--gold);color:var(--navy);font-size:17px;padding:12px 22px;margin:0 10px 0 0}
+.sb-note{font-size:13px;color:var(--muted)}
+.sb-buy{display:inline-block;margin-top:10px;font-size:14px;font-weight:700}
+@media(max-width:700px){.sample-box{flex-direction:column;align-items:center;text-align:left}.sample-box img{width:110px}.btn.sb-main{display:block;text-align:center;margin:0 0 6px}}
+.weekly{background:#fff;border-bottom:1px solid var(--line);padding:36px 0}
+.wk-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.wk-head h2{margin:4px 0 0;font-size:24px}
+.wk-kicker{font-size:12px;letter-spacing:.14em;color:var(--gold);font-weight:700}
+.wk-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wk-card{display:flex;flex-direction:column;gap:4px;background:var(--cream);border-left:4px solid var(--gold);padding:16px 18px;border-radius:6px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.wk-card:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(61,74,102,.12)}
+.wk-tag{font-size:13px;font-weight:700;color:var(--red)}
+.wk-card b{font-size:18px;color:var(--navy);line-height:1.5}
+.wk-en{font-size:14px;color:var(--muted);line-height:1.55}
+.wk-date{font-size:12px;color:var(--slate);margin-top:4px}
+@media(max-width:700px){.wk-grid{grid-template-columns:1fr}}
+.testi .t-card{background:#fff;border-radius:8px;padding:20px;margin:0;border-top:3px solid var(--gold)}
+.testi blockquote{margin:0 0 10px;font-size:15px;line-height:1.8}
+.testi figcaption{font-size:13px;color:var(--muted)}
+.quiz-tip{margin:-14px 0 14px;font-size:15px}
+.qz-step{background:#fff;border-radius:10px;padding:20px;margin-bottom:16px;border:1px solid var(--line)}
+.qz-step h3{margin:0 0 12px;color:var(--navy);display:flex;gap:10px;align-items:center}
+.qz-step h3 span{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#fff;font-size:15px}
+.qz-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.qz-opts button{font:inherit;font-size:15px;padding:12px 14px;border:1.5px solid var(--line);background:var(--cream);border-radius:8px;cursor:pointer;text-align:left;color:var(--ink);transition:.15s}
+.qz-opts button:hover{border-color:var(--gold)}
+.qz-opts button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.qz-rh{color:var(--navy);margin:28px 0 12px}
+.qz-card{display:flex;gap:18px;background:#fff;border:2px solid var(--gold);border-radius:10px;padding:18px;margin-bottom:14px;animation:qzIn .35s ease}
+.qz-card img{width:100px;flex-shrink:0;border-radius:4px;box-shadow:0 3px 10px rgba(0,0,0,.15);align-self:flex-start}
+.qz-card b{font-size:18px;color:var(--navy)}
+.qz-card p{margin:4px 0;font-size:15px;color:#4b5563}
+.qz-card .btn{margin:6px 6px 0 0}
+.qz-price{font-weight:700;color:var(--navy)!important}
+.qz-bundle{flex-shrink:0;width:100px;height:100px;display:grid;place-items:center;background:var(--navy);color:var(--gold);font-weight:700;border-radius:6px}
+.qz-again,.qz-foot{font-size:14px;color:var(--muted)}
+@keyframes qzIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(max-width:560px){.qz-card{flex-direction:column}.qz-bundle{width:100%;height:44px}}
