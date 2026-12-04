@@ -286,3 +286,9 @@ footer.site .foot-grid a:hover{color:var(--gold)}
 .foot-town+footer.site{margin-top:0}
 .npc.eL .bub{left:0;transform:scale(.6);transform-origin:left bottom}.npc.eL.talk .bub{transform:scale(1)}.npc.eL .bub::after{left:20px}
 .npc.eR .bub{left:auto;right:0;transform:scale(.6);transform-origin:right bottom}.npc.eR.talk .bub{transform:scale(1)}.npc.eR .bub::after{left:auto;right:15px}
+.paper-box{display:flex;gap:16px;align-items:center;justify-content:space-between;background:#fff;border:1.5px solid var(--gold);border-radius:8px;padding:16px 20px;margin:18px 0 8px;font-size:15px;line-height:1.7}
+.paper-box b{font-size:17px;color:var(--navy)}
+.pb-btns{display:flex;gap:10px;flex-shrink:0}
+.pb-btns .btn{margin:0;color:#fff;white-space:nowrap}
+.pb-shopee{background:#ee4d2d}.pb-711{background:#00845a}
+@media(max-width:700px){.paper-box{flex-direction:column;align-items:stretch}.pb-btns .btn{flex:1;text-align:center}}
