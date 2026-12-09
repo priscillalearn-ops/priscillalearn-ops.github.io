@@ -376,3 +376,10 @@ footer.site .foot-grid a:hover{color:var(--gold)}
 .wtable td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
 .wprompt{background:#fff;border-left:4px solid var(--gold);padding:16px 18px;border-radius:6px;line-height:1.85;margin-bottom:14px}
 @media(max-width:600px){.wtable{font-size:13px}.wtable th,.wtable td{padding:6px}}
+.mock-box{display:flex;gap:24px;align-items:center;background:#fff;border:2px solid var(--gold);border-radius:10px;padding:24px;box-shadow:0 6px 18px rgba(61,74,102,.08);margin-top:10px}
+.mock-box img{width:150px;flex-shrink:0;border-radius:4px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.mock-box h3{margin:4px 0 8px;color:var(--navy);font-size:22px}
+.mock-box .actions{margin-top:14px}
+.mock-note{font-size:14px;color:#777;margin-top:10px}
+.mock-sec{padding-top:10px;padding-bottom:10px}
+@media(max-width:640px){.mock-box{flex-direction:column;align-items:flex-start}.mock-box img{width:120px}}
