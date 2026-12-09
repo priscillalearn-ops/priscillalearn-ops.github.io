@@ -371,3 +371,8 @@ footer.site .foot-grid a:hover{color:var(--gold)}
 .yt-final h2{margin-top:0}
 @media(max-width:900px){.yt-hero-grid{grid-template-columns:1fr}.yt-row{grid-template-columns:repeat(2,1fr)}.yt-hero h1{font-size:34px}}
 @media(max-width:480px){.yt-row{gap:12px}.yt-card b{font-size:14px}}
+.wtable{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 16px;background:#fff}
+.wtable th{background:var(--navy);color:#fff;padding:8px 10px;text-align:left}
+.wtable td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.wprompt{background:#fff;border-left:4px solid var(--gold);padding:16px 18px;border-radius:6px;line-height:1.85;margin-bottom:14px}
+@media(max-width:600px){.wtable{font-size:13px}.wtable th,.wtable td{padding:6px}}
