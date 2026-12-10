@@ -383,3 +383,4 @@ footer.site .foot-grid a:hover{color:var(--gold)}
 .mock-note{font-size:14px;color:#777;margin-top:10px}
 .mock-sec{padding-top:10px;padding-bottom:10px}
 @media(max-width:640px){.mock-box{flex-direction:column;align-items:flex-start}.mock-box img{width:120px}}
+.note p.model{background:rgba(255,255,255,.1);border-left:4px solid var(--gold);padding:10px 14px;border-radius:4px}
