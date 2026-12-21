@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Power 學測高頻單字｜Priscilla英文</title>
+<meta name="description" content="近十年學測考過的 369 個字，每個字標出年份和題號。彩色版 NT$399、黑白版 NT$299，賣貨便 7-ELEVEN 取貨或匯款。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf7ff,#14122a);
+--sky:light-dark(linear-gradient(160deg,#ffe1ef 0%,#ece3ff 45%,#d9ecff 100%),linear-gradient(160deg,#2a1f4a 0%,#1c2350 55%,#14122a 100%));
+--ink:light-dark(#2b2450,#f1edff);--soft:light-dark(#6b6492,#b9b2dc);
+--rose:light-dark(#e2588f,#ff8fbf);--lav:light-dark(#8a6fe0,#b9a6ff);--blue:light-dark(#5a8fd8,#9cc4ff);
+--card:light-dark(rgb(255 255 255/.78),rgb(40 34 78/.72));--line:light-dark(#e8dff8,#3b3470);--panel:light-dark(#f4eeff,#1b1838)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif TC",serif;line-height:1.15;margin:0 0 .5em;color:var(--ink)}
+h1{font-size:clamp(34px,6vw,52px);font-weight:900}
+h2{font-size:clamp(26px,4vw,36px)}
+h3{margin:0 0 6px;font-size:18px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(40px,5vw,76px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.draft{background:var(--rose);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+.sky{background:var(--sky);position:relative;overflow:hidden}
+.alt{background:var(--panel)}
+.stars{position:absolute;inset:0;pointer-events:none}
+.stars i{position:absolute;width:var(--s);height:var(--s);background:#fff;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:.85}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.lede{font-size:18px;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--lav);color:var(--ink);background:var(--card)}
+.btn.main{background:linear-gradient(90deg,var(--rose),var(--lav));border-color:transparent;color:#fff;box-shadow:0 10px 24px -10px var(--rose)}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.deck{position:relative;height:clamp(380px,44vw,480px)}
+.book{position:absolute;left:50%;top:50%;width:min(58%,270px);transform:translate(-50%,-50%) perspective(900px) rotateY(-14deg) rotateX(3deg);border-radius:4px 10px 10px 4px;box-shadow:-10px 0 0 -4px #1f3e4a,22px 30px 50px -18px rgb(60 30 120/.55)}
+.book img,.thumb img{display:block;width:100%;height:auto;border-radius:inherit}
+.book::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,rgb(0 0 0/.25),transparent 8%,rgb(255 255 255/.12) 60%,transparent)}
+.cover-note{position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--soft);white-space:nowrap}
+.wc{position:absolute;width:min(62%,250px);z-index:2;background:var(--card);border:1px solid rgb(255 255 255/.7);border-radius:22px;padding:18px 22px;box-shadow:0 24px 50px -24px rgb(120 80 200/.55)}
+.wc b{font-family:Quicksand,sans-serif;font-size:26px;display:block;line-height:1.1}
+.wc .st{color:var(--rose);font-size:15px}
+.wc .zh{color:var(--soft);font-size:15px}
+.wc .col{font-size:15px;margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:13px;padding:2px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
+.tag.ok{background:var(--rose);border-color:var(--rose);color:#fff;font-weight:700}
+.wc.w1{top:2%;left:0;transform:rotate(-5deg)}
+.wc.w2{bottom:6%;right:0;transform:rotate(4deg)}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px;padding:0;margin:0;list-style:none}
+.checks li{padding:14px 16px 14px 44px;position:relative;background:var(--card);border-radius:16px;border:1px solid var(--line)}
+.checks li .paw{position:absolute;left:14px;top:17px;width:20px;height:20px;color:var(--rose)}
+.paw,.face{display:inline-block;vertical-align:middle}
+.mochi{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.mochi img{width:100%;height:auto;border-radius:22px;box-shadow:0 30px 60px -30px rgb(120 80 200/.6);transform:rotate(-2deg)}
+.mochi .face{width:72px;height:58px;color:var(--ink);margin-bottom:8px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 16px}
+.stats span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:700}
+.trail{display:flex;gap:18px;justify-content:center;color:var(--lav);opacity:.7;margin-top:28px}
+.trail .paw{width:22px;height:22px}.trail .paw:nth-child(even){transform:translateY(10px) rotate(12deg)}.trail .paw:nth-child(odd){transform:rotate(-12deg)}
+footer .face{width:56px;height:45px;color:var(--soft);margin-right:10px}
+.bars{display:grid;gap:16px;margin-top:8px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:4px}
+.bar .lab strong{font-family:Quicksand,sans-serif;font-size:22px}
+.track{height:20px;background:var(--line);border-radius:999px;overflow:hidden}
+.fill{height:100%;background:var(--soft);border-radius:999px}
+.fill.hot{background:linear-gradient(90deg,var(--rose),var(--lav))}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.rep{display:grid;gap:4px}
+.rw{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--line)}
+.rw b{font-family:Quicksand,sans-serif;font-size:21px}
+.inside{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.inside div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.inside strong{display:block;font-family:Quicksand,"Noto Sans TC",sans-serif;font-size:28px;color:var(--lav);line-height:1.25}
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.plan div{background:var(--card);border-radius:20px;padding:20px;border:1px solid var(--line)}
+.plan h3{color:var(--rose)}
+.voices{border:2px dashed var(--lav);border-radius:20px;padding:22px;background:var(--card)}
+.voices .note{color:var(--rose);font-weight:700}
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:860px}
+.pc{border-radius:24px;padding:24px;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);box-shadow:0 24px 50px -30px rgb(120 80 200/.5)}
+.pc.color{border:2px solid var(--rose)}
+.thumb{width:120px;border-radius:4px 8px 8px 4px;margin:0 auto 16px;box-shadow:8px 12px 24px -10px rgb(60 30 120/.5)}
+.swatch{height:120px;border-radius:16px;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-family:Quicksand,sans-serif;font-size:28px;color:#fff}
+.swatch.c{background:linear-gradient(135deg,#ff9cc6,#b9a2ff 55%,#8ec5ff)}
+.swatch.bw{background:repeating-linear-gradient(135deg,#ffffff 0 10px,#eeeeee 10px 20px);color:#333;border:1px solid #ddd}
+.pc .amt{font-family:Quicksand,sans-serif;font-size:36px;line-height:1.1;margin:6px 0}
+.ph{color:var(--rose);font-size:14px}
+.pc ul{padding-left:1.1em;margin:10px 0 18px;flex:1}
+.pc .btn{width:100%}
+.badge{display:inline-block;background:var(--rose);color:#fff;font-size:13px;border-radius:999px;padding:2px 10px;margin-bottom:8px;align-self:flex-start}
+.pay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:860px;margin-top:24px}.pay div{background:var(--card);border:1px dashed var(--lav);border-radius:20px;padding:20px}
+.gift{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;background:var(--sky);border-radius:28px;padding:clamp(20px,3vw,32px);margin:8px 0 28px;max-width:860px}
+.gift img{width:100%;height:auto;border-radius:16px;transform:rotate(-3deg);box-shadow:0 20px 40px -20px rgb(120 80 200/.6)}
+.gift .next{display:flex;gap:12px;margin-top:12px}
+.gift .next span{width:64px;height:86px;border-radius:10px;border:2px dashed var(--lav);display:flex;align-items:center;justify-content:center;font-family:Quicksand,sans-serif;font-size:28px;color:var(--lav);background:var(--card)}
+#run{position:fixed;left:0;bottom:6px;width:76px;height:82px;z-index:40;cursor:pointer;border:0;padding:0;background:none;-webkit-tap-highlight-color:transparent}
+#run .in{width:100%;height:100%;transform-origin:50% 90%}
+#run .dog{width:100%;height:100%;filter:drop-shadow(0 6px 6px rgb(60 30 120/.25))}
+#run.walk .dog{animation:bob .32s ease-in-out infinite alternate}
+#run.walk .tail{animation:wag .2s ease-in-out infinite alternate;transform-origin:96px 90px}
+#run.hop .dog{animation:hop .6s ease-out}
+#run .say{position:absolute;bottom:88%;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:13px;color:var(--ink);opacity:0;transition:opacity .2s}
+#run.talk .say{opacity:1}
+#run:focus-visible{outline:3px solid var(--blue);border-radius:12px}
+@keyframes bob{from{transform:translateY(0) rotate(-4deg)}to{transform:translateY(-6px) rotate(4deg)}}
+@keyframes wag{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+@keyframes hop{0%{transform:translateY(0)}40%{transform:translateY(-40px) rotate(-8deg)}100%{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){#run.walk .dog,#run.walk .tail,#run.hop .dog{animation:none}}
+.wins{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;margin:4px 0 22px;box-shadow:0 20px 40px -26px rgb(120 80 200/.5)}
+.wins .wl{margin:0 0 10px;color:var(--soft)}
+.wb{display:flex;flex-wrap:wrap;gap:12px}
+.wb span{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(24px,4vw,34px);line-height:1.2;background:linear-gradient(90deg,var(--rose),var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wb span:last-child{font-size:18px;color:var(--soft);-webkit-text-fill-color:var(--soft);align-self:flex-end}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px}
+.faq p{color:var(--soft)}
+footer{font-size:15px;color:var(--soft)}
+.small{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.hero .wrap,.two,.inside,.plan,.price,.pay,.faq,.checks,.mochi,.gift{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:110px minmax(0,1fr)}.deck{height:410px}}
+</style>
+</head>
+<body>
+
+<section class="band hero sky">
+ <div class="stars" id="stars1"></div>
+ <div class="wrap">
+  <div>
+   <h1>學測愛考的字，<br>一直在重考。</h1>
+   <p class="lede">Word Power 把 106–115 學年度、近十年學測英文考過的字整理成 10 個 List。每個字都標出年份和題號，最常考的排最前面。</p>
+   <div class="btns">
+    <a class="btn main" href="#buy">選彩色版或黑白版</a>
+    <a class="btn" href="#trial">先看免費試閱</a>
+   </div>
+   <p class="small" style="margin-top:14px">紙本 A5・彩色／黑白兩種・賣貨便 7-ELEVEN 取貨或直接匯款</p>
+  </div>
+  <div class="deck" id="deck"><div class="book"><img src="cover.jpg" alt="Word Power 學測高頻單字 封面" width="423" height="594"></div><span class="cover-note">封面示意</span></div>
+ </div>
+</section>
+
+<section class="band alt" id="for">
+ <div class="wrap">
+  <h2>如果你……</h2>
+  <ul class="checks">
+   <li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>學測只剩幾週，7000 單背不完，不知道先背哪些</li>
+   <li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>單字看過很多次，到了考卷上還是想不起來</li>
+   <li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>綜合測驗、文意選填常常卡在一兩個字</li>
+   <li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>想知道「學測真的考過什麼」，不想再背用不到的字</li>
+  </ul>
+  <p style="margin-top:20px">這本就是寫給你的。</p>
+ </div>
+</section>
+
+<section class="band" id="diff">
+ <div class="wrap two">
+  <div>
+   <h2>不用從 7000 個字背起</h2>
+   <p>7000 單照字母或級數排，什麼都收。Word Power 只收學測真的考過的字，再依考過幾次排序：跨年重複考的 ★★★ 先背，考過正解的 ★★ 第二，只出現在選項的字放附錄。</p>
+   <p>考前時間不夠，就從最上面開始背。</p>
+  </div>
+  <div class="bars" id="bars"></div>
+ </div>
+</section>
+
+<section class="band alt" id="repeat">
+ <div class="wrap two">
+  <div>
+   <h2>同一個字，學測考了好幾年</h2>
+   <p>這幾個都在 ★★★ 裡。書中每個字的出處都標好了，「正解」代表它是那題的答案。</p>
+   <p class="small">106-18＝106 學年度第 18 題；文＝文意選填</p>
+  </div>
+  <div class="rep" id="rep"></div>
+ </div>
+</section>
+
+<section class="band" id="inside">
+ <div class="wrap">
+  <h2>書裡有什麼</h2>
+  <div class="inside">
+   <div><strong>369</strong>重點字，分成 10 個 List：★★★ 跨年重複考 117 個、★★ 考過正解 252 個</div>
+   <div><strong>出處</strong>每個字標出學測年份和題號，正解另外標出</div>
+   <div><strong>搭配</strong>每個字附詞性、中文、搭配用法和例句，目標字和搭配粗體標出</div>
+   <div><strong>459</strong>只出現在選項的字（A–Z），程度好的同學可以直接挑戰</div>
+   <div><strong>索引</strong>重點字 A–Z 索引，查字很快</div>
+   <div><strong>A5</strong>小本好帶，通勤、下課十分鐘都能背</div>
+  </div>
+ </div>
+</section>
+
+<section class="band sky" id="plan">
+ <div class="stars" id="stars2"></div>
+ <div class="wrap" style="position:relative">
+  <h2>考前怎麼用</h2>
+  <div class="plan">
+   <div><h3>只剩 2 週</h3><p>先背 ★★★ 的 117 個，每天大約 9 個。</p></div>
+   <div><h3>還有 1 個月</h3><p>每 3 天背 1 個 List，一個月背完 369 個重點字。</p></div>
+   <div><h3>程度好的同學</h3><p>背完重點字，再挑戰附錄 459 個選項字。</p></div>
+  </div>
+ </div>
+</section>
+
+
+<section class="band" id="mochi">
+ <div class="wrap mochi">
+  <img src="mochi-card.jpg" alt="鮮奶麻糬角色卡：白色小狗，SSR 五星，萌犬・治癒系" width="664" height="886">
+  <div>
+   <svg class="face" viewBox="0 0 80 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12c3-4 5 3 8-1s5 3 8-1 5 3 8-1 5 3 8-1 5 3 8-1 5 2 8 0"/><path d="M10 22l6 20 6-18"/><path d="M70 22l-6 20-6-18"/><path d="M28 48c6 6 18 6 24 0"/></g><g fill="currentColor"><circle cx="32" cy="34" r="2.6"/><circle cx="48" cy="34" r="2.6"/><ellipse cx="40" cy="44" rx="3.2" ry="2.2"/></g></svg>
+   <h2>背單字的時候，有鮮奶麻糬陪你</h2>
+   <p>這隻小白狗是鮮奶麻糬。背到快睡著的時候，想想牠：再一個 List 就好。</p>
+   <div class="stats"><span>萌犬・治癒系</span><span>技能：下巴靠靠</span><span>必殺：抓抓抓飛撲</span></div>
+  </div>
+ </div>
+ <div class="trail"><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg></div>
+</section>
+
+
+
+<section class="band alt" id="trial">
+ <div class="wrap two">
+  <div>
+   <h2>先免費試閱</h2>
+   <p>試閱包含 List 1，也就是 37 個最常考的字，還有附錄前兩頁。先背背看，覺得有用再買。</p>
+  </div>
+  <div style="align-self:center"><a class="btn" href="https://portaly.cc/priscillalearn">下載免費試閱</a></div>
+ </div>
+</section>
+
+<section class="band" id="buy">
+ <div class="wrap">
+  <h2>彩色還是黑白？</h2>
+  <p>內容完全一樣，差在印刷。喜歡一頁頁翻著看的選彩色；想邊背邊寫、價格輕一點的選黑白。</p>
+  <div class="gift">
+   <img src="mochi-card.jpg" alt="鮮奶麻糬卡第一款" width="664" height="886">
+   <div>
+    <span class="badge">買就送</span>
+    <h3 style="font-size:24px;font-family:'Noto Serif TC',serif">隨機送一張鮮奶麻糬卡</h3>
+    <p>每筆訂單隨書附上鮮奶麻糬卡，款式隨機。現在是第一款，之後會推出其他款式，一起收集。</p>
+    <div class="next"><span>?</span><span>?</span><span>?</span></div>
+    <p class="small" style="margin-top:8px">新款敬請期待</p>
+   </div>
+  </div>
+  <div class="price">
+   <div class="pc color">
+    <div class="thumb"><img src="cover.jpg" alt="彩色版封面示意" width="423" height="594"></div>
+    <span class="badge">彩色印刷版</span>
+    <div class="amt">NT$399</div>
+    <div class="ph" style="color:var(--soft)">全彩內頁、彩色封面・目前私訊訂購</div>
+    <ul><li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>全彩內頁，★ 等級和正解用顏色標出</li><li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>369 個重點字＋459 個選項字</li><li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>A5 共 64 頁</li></ul>
+    <a class="btn main" href="https://line.me/R/ti/p/@003qibcu">私訊 LINE 訂購彩色版</a>
+   </div>
+   <div class="pc">
+    <div class="thumb"><img src="cover.jpg" alt="黑白版封面示意" width="423" height="594"></div>
+    <span class="badge" style="background:var(--soft)">黑白列印版</span>
+    <div class="amt">NT$299</div>
+    <div class="ph" style="color:var(--soft)">黑白內頁、彩色封面、膠裝</div>
+    <ul><li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>黑白內頁，方便直接畫線、寫筆記</li><li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>369 個重點字＋459 個選項字</li><li><svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><ellipse cx="25" cy="14" rx="5.5" ry="7.5"/><ellipse cx="39" cy="14" rx="5.5" ry="7.5"/><ellipse cx="13" cy="27" rx="5" ry="7" transform="rotate(-20 13 27)"/><ellipse cx="51" cy="27" rx="5" ry="7" transform="rotate(20 51 27)"/><path d="M32 30c-5 0-8 6-12 10-4 4-3 13 5 12 3-.4 5-1.5 7-1.5s4 1.1 7 1.5c8 1 9-8 5-12-4-4-7-10-12-10z"/></g></svg>A5 共 64 頁</li></ul>
+    <a class="btn" href="https://myship.7-11.com.tw/general/detail/GM2612040667557">到賣貨便購買</a>
+   </div>
+  </div>
+  <div class="pay">
+   <div><h3>付款方式一：賣貨便</h3><p>按上面的按鈕下單，到 7-ELEVEN 門市取貨。接單後印製，下單後 5 個工作天內出貨。</p></div>
+   <div><h3>付款方式二：直接匯款</h3><p>私訊 IG @pris.cillagogogo 或官方 LINE @003qibcu，告訴我要彩色還是黑白、幾本，我會給你匯款資訊。</p></div>
+  </div>
+  <p class="small" style="margin-top:18px">同一個賣貨便賣場也有單字＋片語套組 NT$449、學測衝刺全套 NT$799。</p>
+ </div>
+</section>
+
+<section class="band alt" id="faq">
+ <div class="wrap">
+  <h2>常見問題</h2>
+  <div class="faq">
+   <div><h3>怎麼買？</h3><p>用賣貨便下單到 7-ELEVEN 取貨，或私訊 IG／LINE 直接匯款。</p></div>
+   <div><h3>鮮奶麻糬卡怎麼送？</h3><p>每筆訂單隨書附一張，款式隨機。之後出新款也會隨書送。</p></div>
+   <div><h3>彩色和黑白內容一樣嗎？</h3><p>一樣，只差在印刷顏色。</p></div>
+   <div><h3>可以先看內容嗎？</h3><p>可以，免費試閱有 List 1 的 37 個字和附錄前兩頁。</p></div>
+   <div><h3>老師可以拿來上課嗎？</h3><p>請洽「教師版＋班級授權」方案：IG @pris.cillagogogo 或官方 LINE @003qibcu。</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band sky" id="about">
+ <div class="stars" id="stars3"></div>
+ <div class="wrap" style="position:relative;max-width:860px">
+  <svg class="face" style="width:72px;height:58px;color:var(--ink)" viewBox="0 0 80 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12c3-4 5 3 8-1s5 3 8-1 5 3 8-1 5 3 8-1 5 3 8-1 5 2 8 0"/><path d="M10 22l6 20 6-18"/><path d="M70 22l-6 20-6-18"/><path d="M28 48c6 6 18 6 24 0"/></g><g fill="currentColor"><circle cx="32" cy="34" r="2.6"/><circle cx="48" cy="34" r="2.6"/><ellipse cx="40" cy="44" rx="3.2" ry="2.2"/></g></svg>
+  <h2>關於 Priscilla 老師</h2>
+  <div class="stats"><span>國高中英文補習班老師</span><span>多益金色證書</span><span>雅思 8 分</span></div>
+  <div class="wins">
+   <p class="wl">去年我帶的學測班學生，考上了</p>
+   <div class="wb"><span>台灣大學</span><span>台灣科技大學</span><span>成功大學</span><span>中山醫學大學</span><span>等</span></div>
+  </div>
+  <p>我每週在補習班帶國中、高中和學測班，最常聽到學生說：「單字背了又忘，不知道哪些才會考。」</p>
+  <p>所以 Word Power 只收學測真的考過的字，每個字標出年份和題號，讓你知道它為什麼值得背。書裡的編排、中文解釋、搭配和例句，都是我一個字一個字整理的。</p>
+  <p>不知道該買彩色還是黑白、或程度適不適合？私訊我，告訴我你的年級，我幫你看。</p>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>學測出處依大考中心公布的歷屆試題整理。書中講解、例句與插畫皆為原創，請勿影印、掃描或轉售。</p>
+  <p>IG：<a href="https://www.instagram.com/pris.cillagogogo">@pris.cillagogogo</a>　官方 LINE：<a href="https://line.me/R/ti/p/@003qibcu">@003qibcu</a></p>
+ </div>
+</footer>
+
+<button id="run" type="button" aria-label="鮮奶麻糬"><div class="in"><svg class="dog" viewBox="0 0 120 130" aria-hidden="true"><g stroke="#1b1b1b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path class="tail" d="M95 90c9-5 15 2 10 7-3 3-8 1-6-3" fill="none"/><path d="M30 33C21 35 19 44 12 50 3 58 8 67 19 64 17 80 18 97 24 110c4 12 16 12 22 4 6 8 20 8 26 0 8 8 22 6 24-8 4-14 2-30 0-42 10 2 16-6 8-14-6-6-8-16-16-18" fill="#fff"/><path d="M28 36l6-17 6 12 6-17 6 15 6-16 6 14 6-15 6 13 6-14 6 12 2 13" fill="#fff"/></g><circle cx="47" cy="56" r="4.8" fill="#1b1b1b"/><circle cx="73" cy="56" r="4.8" fill="#1b1b1b"/><ellipse cx="60" cy="68" rx="6.5" ry="3.8" fill="#1b1b1b"/><g stroke="#ef3b6e" stroke-width="2.4" stroke-linecap="round"><path d="M31 64l-2 6M36 64l-2 6M41 64l-2 6M79 64l-2 6M84 64l-2 6M89 64l-2 6"/></g></svg></div><span class="say">再一個 List！</span></button>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tags=src=>src.split("、").map(t=>`<span class="tag${t.includes("正解")?" ok":""}">${esc(t)}</span>`).join("");
+const deck=[
+ {w:"transfer",s:"★★★",z:"v./n. 轉移；轉學",c:"transfer from A to B",src:"112-20、111-10、109文 正解、106-18 正解"},
+ {w:"potential",s:"★★★",z:"adj./n. 潛在的；潛力",c:"potential risks",src:"114-19、113-14、111-4 正解"},
+ {w:"circulate",s:"★★★",z:"v. 流通；循環",c:"news circulates",src:"114-13 正解、113-4、110-11"}
+];
+document.getElementById("deck").insertAdjacentHTML("beforeend",deck.slice(0,2).map((d,i)=>`<div class="wc w${i+1}"><span class="st">${esc(d.s)}</span><b>${esc(d.w)}</b><div class="zh">${esc(d.z)}</div><div class="col">${esc(d.c)}</div><div class="tags">${tags(d.src)}</div></div>`).join(""));
+const bars=[
+ {l:"俗稱的「7000 單」",n:"約 7000 字",p:100,h:false},
+ {l:"Word Power 重點字",n:"369 字",p:5.3,h:true},
+ {l:"其中 ★★★ 跨年重複考",n:"117 字",p:1.7,h:true}
+];
+document.getElementById("bars").innerHTML=bars.map(b=>`<div class="bar"><div class="lab"><span>${esc(b.l)}</span><strong>${esc(b.n)}</strong></div><div class="track"><div class="fill${b.h?" hot":""}" style="width:${Math.max(b.p,3)}%"></div></div></div>`).join("");
+const rep=[
+ {w:"transfer",src:"112-20、111-10、109文 正解、106-18 正解"},
+ {w:"advantage",src:"114-19、113-7、108-24 正解"},
+ {w:"credit",src:"114-9、113-7 正解、107-10"},
+ {w:"vacant",src:"115-3 正解、114-6 正解、106-3"},
+ {w:"resource",src:"115-7、114-8、107-22 正解"}
+];
+document.getElementById("rep").innerHTML=rep.map(r=>`<div class="rw"><b>${esc(r.w)}</b><div class="tags" style="margin:0">${tags(r.src)}</div></div>`).join("");
+const star=[[8,12,14],[22,70,9],[46,8,11],[62,80,16],[78,22,10],[90,60,13],[34,40,7],[70,48,8]];
+{
+const r=document.getElementById("run"),inn=r.querySelector(".in"),say=r.querySelector(".say");
+const lines=["再一個 List！","背單字囉～","汪！加油","今天背 9 個就好"];
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let x=20,tx=20,face=1,wait=0,last=0;
+const maxX=()=>Math.max(0,innerWidth-r.offsetWidth-8);
+const pick=()=>{tx=Math.random()*maxX();};
+const step=t=>{const dt=Math.min(60,t-(last||t));last=t;
+ if(wait>0){wait-=dt;r.classList.remove("walk");}
+ else{const d=tx-x;if(Math.abs(d)<2){wait=800+Math.random()*2400;pick();}
+  else{const v=Math.sign(d)*Math.min(Math.abs(d),0.11*dt);x+=v;face=v<0?-1:1;r.classList.add("walk");}}
+ r.style.transform=`translateX(${x}px)`;inn.style.transform=`scaleX(${face})`;requestAnimationFrame(step);};
+if(still){x=maxX();r.style.transform=`translateX(${x}px)`;}else{pick();requestAnimationFrame(step);}
+addEventListener("resize",()=>{x=Math.min(x,maxX());tx=Math.min(tx,maxX());});
+r.addEventListener("click",()=>{say.textContent=lines[Math.floor(Math.random()*lines.length)];r.classList.remove("hop");void r.offsetWidth;r.classList.add("hop","talk");wait=1600;clearTimeout(r._t);r._t=setTimeout(()=>r.classList.remove("talk","hop"),1600);});
+}
+for(const id of ["stars1","stars2","stars3"]){document.getElementById(id).innerHTML=star.map(([x,y,s])=>`<i style="left:${x}%;top:${y}%;--s:${s}px"></i>`).join("");}
+}
+</script>
+</body>
+</html>
